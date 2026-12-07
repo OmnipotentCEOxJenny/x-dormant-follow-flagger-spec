@@ -38,6 +38,8 @@ Flag long-inactive, non-reciprocal follows (accounts the user follows that don't
 - A scan on Nov 3, 2026: 609 accounts flagged; 0 unfollowed. (Counts only; no account lists are included.)
 - A daily log on Nov 18, 2026: a follower-cleanup list was emailed to Rob; "no unfollowing was done." The same log records that a paid version was checked and found "not workable as designed" under X's API pricing and policies.
 
+**Note on "auto":** the criteria doc, the white paper outline and the scoring script describe "auto-unfollow" for non-mutuals in phases 1–4. Nothing in this toolkit unfollows on its own. Its README says the scripts do not call unfollow APIs, and 0 accounts have been unfollowed. Under the compliance note below, any unfollowing would be done by hand.
+
 ## Compliance note
 
 X's automation rules ban following or unfollowing "in a bulk, aggressive, or indiscriminate manner" and forbid scripting the X website ([help.x.com/en/rules-and-policies/x-automation](https://help.x.com/en/rules-and-policies/x-automation)). A flag-only design, where the user unfollows by hand, is the compliant path.
